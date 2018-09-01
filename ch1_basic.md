@@ -42,20 +42,21 @@
   + jQuery의 DOM 조작 방식에 대한 문제 개선
   + DOM에 대한 새로운 접근방식 
 
-- 왜 Virtual DOM이 필요한가?
-  + DOM에 변화가 생기면 렌더 트리를 재생성하고 이 과정에서 모든 요소들의 스타일이 다시 계산되고, 레이아웃을 만들고 페인팅을 하는 과정이 반복된다. DOM 조작이 많이 발생한다면 브라우저가 변화를 적용하기 위해 많은 연산을 해야 한다. React는 이부분을 Virtual DOM을 사용해 성능을 개선하였다.  
+- 왜 Virtual DOM이 필요한가?  
   
-![](https://user-images.githubusercontent.com/6733004/44947258-73963380-ae45-11e8-96f2-8a183e2d2d48.png)  
-> + DOM Tree 생성
+  ![](https://user-images.githubusercontent.com/6733004/44947258-73963380-ae45-11e8-96f2-8a183e2d2d48.png)  
+  + DOM에 변화가 생기면 렌더 트리를 재생성하고 이 과정에서 모든 요소들의 스타일이 다시 계산되고, 레이아웃을 만들고 페인팅을 하는 과정이 반복된다. DOM 조작이 많이 발생한다면 브라우저가 변화를 적용하기 위해 많은 연산을 해야 한다. React는 이부분을 Virtual DOM을 사용해 성능을 개선하였다.
+
+> 1) DOM Tree 생성
 >    + 브라우저의 렌더 엔진이 HTML 파싱후 DOM Tree 생성 
->  + Render Tree 생성
+> 2) Render Tree 생성
 >    + 노드 스타일 처리 과정 - attachment
 >    + DOM 트리의 노드가 가진 `attach` 메서드를 통해 스타일 정보를 계산하고 객체 형태로 반환
 >      + DOM 트리에 새로운 노드가 추가되면 노드의 `attach` 메서드가 실행 됨
 >    + Render Tree 생성시에 각 요소의 스타일 처리과정이 포함되고 다른 요소들의 스타일 속성도 참조
->  + Layout(reflow) 
+> 3) Layout(reflow) 
 >    + 스크린 좌표를 참조하여 표시 위치 결정
->  + Painting 
+> 4) Painting 
 >    + 렌더링된 요소에 색을 입히는 과정. 트리의 각 노드들을 거치면서 `paint` 메서드 호출
 
 - Vritual DOM은 어떻게 동작하는가?
