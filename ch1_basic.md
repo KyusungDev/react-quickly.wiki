@@ -59,7 +59,8 @@
 > 4) Painting 
 >    + 렌더링된 요소에 색을 입히는 과정. 트리의 각 노드들을 거치면서 `paint` 메서드 호출
 
-- Vritual DOM은 어떻게 동작하는가?
+- Vritual DOM은 어떻게 동작하는가?  
+  ![](https://user-images.githubusercontent.com/6733004/44947336-ac82d800-ae46-11e8-9a79-62d321843d00.jpg)  
   + Vritual DOM은 새로운 개념이 아니다. DOM 트리의 변화를 감지하여 실제 변경이 일어난 부분에 대해 오프라인 DOM에 적용하고, 모든 연산이 끝나면 최종적인 변화를 실제 DOM에 한번에 적용하는 것이다.
 
 > - Tree Diff 알고리즘
