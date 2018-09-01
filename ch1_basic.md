@@ -1,0 +1,65 @@
+## React란 무엇인가?
+- Facebook이 만든 UI 컴포넌트 라이브러리  
+![](https://user-images.githubusercontent.com/6733004/44943372-45dacb80-ae00-11e8-980c-0ed739f06afa.jpg)
+
+### 특징
+- 자바스크립트 기반의 컴포넌트 기반 아키텍처
+  + 템플릿언어가 아닌 자바스크립트로 컴포넌트 작성
+  + 특정 관심사에 집중된 기능 블록 (관심사의 분리)
+- Virtual DOM
+- 단방향 데이터 흐름 지향
+
+### Questions
+- 컴포넌트
+  + 컴포넌트는 프로그래밍의 한 부분을 의미하며 재사용이 가능한 최소 단위
+![](https://user-images.githubusercontent.com/6733004/44943426-2c864f00-ae01-11e8-8137-882d4a6a4450.jpg)
+
+- 컴포넌트 기반으로 개발해야 하는 이유?
+  + 현대의 웹은 크고 복잡하다.
+  + 복잡한 문제(개발할 시스템)를 작게 나누어서 해결하기 위해 필요하다.
+  + 컴포넌트 단위로 코드를 작성하면 캡슐화(테스트 가용성, 신뢰성), 확장성, 결합성, 재사용성 같은 이점이 있다.
+
+- 관심사의 분리
+  + 각 부문이 각자의 관심사를 갖도록 컴퓨터 프로그램을 여러 부문으로 나누는 설계 원칙
+
+- React의 관심사의 분리가 무엇을 뜻하는가?
+  + 기존의 웹 개발 방식은 관심사의 분리보단 마크업, 디자인, 로직을 분리하는 기술의 분리에 가까웠다.
+  + React는 기존의 방식이 아닌 컴포넌트 형태로 관심사를 분리하도록 하였다. 
+![](https://user-images.githubusercontent.com/6733004/44943427-2c864f00-ae01-11e8-84b0-e013c2a4611e.png)
+
+> React.js는 컴포넌트로써 마크업과 뷰의 로직을 createClass()의 안에 작성합니다. 하지만 마크업은 HTML이나 mustache로 작성하고 뷰의 로직은 자바스크립트로 나눠서 작성하는 기존의 방식을 취하지 않아 마음에 들지 않는 사람도 있을 것 같습니다. 이 사안에 대해 React.js의 개발자인 Pete Hunt는 “그것은 관심사의 분리(Separation of concerns)가 아니라 기술의 분리(Speparation of technologies)”라며 마크업과 뷰의 로직은 긴밀해야 한다고 언급했습니다. 거기에 템플릿의 문법으로 불필요하게 코드를 작성하는 것보다 자바스크립트로 작성하는 것이 더 좋다고 말하고 있습니다. 
+
+- 명령형과 선언형
+  + 명령형 프로그래밍
+  + 선언형 프로그래밍
+    + 함수형 프로그래밍
+    + 반응형 (Reactive) 프로그래밍
+
+- Virtual DOM
+  + jQuery의 문제
+  + DOM에 대한 새로운 접근
+
+- Vritual DOM은 어떻게 동작하는가?
+http://nillk.tistory.com/27
+http://guswnsxodlf.github.io/react-diff-algorithm
+https://velopert.com/3236
+http://www.holaxprogramming.com/2018/04/15/react-optimizing-virtual-dom-explained/
+https://reactjs-kr.firebaseapp.com/docs/reconciliation.html
+
+- 단방향 데이터 흐름은 왜 필요한가?
+  + React.js는 단방향 데이터 흐름을 지향한다. 양방향 데이터 바인딩을 사용할 때처럼 작성할 코드의 양이 확연히 줄거나 하지는 않지만 애플리케이션의 데이터를 관리하는 모델 컴포넌트가 있고 그 데이터를 UI 컴포넌트에 전달하는 단순한 데이터 흐름으로 이해하고 관리하기 쉬운 애플리케이션을 만들 수 있다.
+
+![](https://user-images.githubusercontent.com/6733004/44943424-2bedb880-ae01-11e8-9689-41591e1d79a3.png)
+![](https://user-images.githubusercontent.com/6733004/44943425-2c864f00-ae01-11e8-84d3-3757af3451d2.jpg)
+
+> 과거엔 데이터가 변경되면 전체를 새로 그리는 간편하고 단순한 방법으로 애플리케이션을 구현했습니다. 현대에 들어 애플리케이션을 개발하는 방법이 많이 복잡해졌다고 생각합니다. Angular.js의 양방향 데이터 바인딩은 코드를 줄여주고 사용하기 편하지만, 규모가 커질수록 데이터의 흐름을 추적하기 힘듭니다. React.js는 근원(根源)으로 돌아가는 개발 방법입니다. 그리고 그 과정에서 발생하는 비효율적인 부분, 예를 들어 DOM 전체를 갱신해야하는 문제를 VIRTUAL DOM과 비교(diff)로 해결했습니다.
+
+## 참고
+- http://han41858.tistory.com/15
+- https://medium.com/@RianCommunity/react%EC%9D%98-%ED%83%84%EC%83%9D%EB%B0%B0%EA%B2%BD%EA%B3%BC-%ED%8A%B9%EC%A7%95-4190d47a28f
+- https://velopert.com/3236
+- https://blog.coderifleman.com/2015/06/23/learning-react-1/
+- http://sungjk.github.io/2017/07/17/fp.html
+- https://sungjk.github.io/2017/07/17/fp2.html
+- https://zeddios.tistory.com/303
+
