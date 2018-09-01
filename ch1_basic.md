@@ -44,6 +44,7 @@
 
 - 왜 Virtual DOM이 필요한가?
   + DOM에 변화가 생기면 렌더 트리를 재생성하고 이 과정에서 모든 요소들의 스타일이 다시 계산되고, 레이아웃을 만들고 페인팅을 하는 과정이 반복된다. DOM 조작이 많이 발생한다면 브라우저가 변화를 적용하기 위해 많은 연산을 해야 한다. React는 이부분을 Virtual DOM을 사용해 성능을 개선하였다.  
+  
 ![](https://user-images.githubusercontent.com/6733004/44947258-73963380-ae45-11e8-96f2-8a183e2d2d48.png)  
 > + DOM Tree 생성
 >    + 브라우저의 렌더 엔진이 HTML 파싱후 DOM Tree 생성 
