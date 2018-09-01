@@ -36,8 +36,8 @@
     + 반응형 (Reactive) 프로그래밍
 
 - Virtual DOM
-  + jQuery의 문제
-  + DOM에 대한 새로운 접근
+  + jQuery의 문제점을 개선 
+  + DOM에 대한 새로운 접근방식 
 
 - Vritual DOM은 어떻게 동작하는가?
 http://nillk.tistory.com/27
