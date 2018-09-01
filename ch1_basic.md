@@ -34,17 +34,25 @@
   + 선언형 프로그래밍
     + 함수형 프로그래밍
     + 반응형 (Reactive) 프로그래밍
+    + http://sungjk.github.io/2017/07/17/fp.html
+    + https://sungjk.github.io/2017/07/17/fp2.html
+    + https://zeddios.tistory.com/303
 
 - Virtual DOM
-  + jQuery의 DOM 조작 방식에 대한 성능 문제
-  + DOM에 대한 새로운 접근방식 
+  + jQuery의 DOM 조작 방식에 대한 문제 개선
+  + DOM에 대한 새로운 접근방식 (더블 버퍼링)
 
 - Vritual DOM은 어떻게 동작하는가?
-http://nillk.tistory.com/27
-http://guswnsxodlf.github.io/react-diff-algorithm
-https://velopert.com/3236
-http://www.holaxprogramming.com/2018/04/15/react-optimizing-virtual-dom-explained/
-https://reactjs-kr.firebaseapp.com/docs/reconciliation.html
+  + https://velopert.com/3236
+  + http://www.holaxprogramming.com/2018/04/15/react-optimizing-virtual-dom-explained/
+
+- Tree Diff 알고리즘
+  + http://nillk.tistory.com/27
+  + http://guswnsxodlf.github.io/react-diff-algorithm
+  + http://book.algospot.com/estimation.html
+
+- 재조정(Reconciliation)
+  + https://reactjs-kr.firebaseapp.com/docs/reconciliation.html
 
 - 단방향 데이터 흐름은 왜 필요한가?
   + React.js는 단방향 데이터 흐름을 지향한다. 양방향 데이터 바인딩을 사용할 때처럼 작성할 코드의 양이 확연히 줄거나 하지는 않지만 애플리케이션의 데이터를 관리하는 모델 컴포넌트가 있고 그 데이터를 UI 컴포넌트에 전달하는 단순한 데이터 흐름으로 이해하고 관리하기 쉬운 애플리케이션을 만들 수 있다.
@@ -59,7 +67,4 @@ https://reactjs-kr.firebaseapp.com/docs/reconciliation.html
 - https://medium.com/@RianCommunity/react%EC%9D%98-%ED%83%84%EC%83%9D%EB%B0%B0%EA%B2%BD%EA%B3%BC-%ED%8A%B9%EC%A7%95-4190d47a28f
 - https://velopert.com/3236
 - https://blog.coderifleman.com/2015/06/23/learning-react-1/
-- http://sungjk.github.io/2017/07/17/fp.html
-- https://sungjk.github.io/2017/07/17/fp2.html
-- https://zeddios.tistory.com/303
-
+- http://www.holaxprogramming.com/2018/04/15/react-optimizing-virtual-dom-explained/
