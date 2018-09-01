@@ -43,8 +43,8 @@
   + DOM에 대한 새로운 접근방식 
 
 - 왜 Virtual DOM이 필요한가?
-  + DOM에 변화가 생기면 렌더 트리를 재생성하고 이 과정에서 모든 요소들의 스타일이 다시 계산되고, 레이아웃을 만들고 페인팅을 하는 과정이 반복된다. DOM 조작이 많이 발생한다면 브라우저가 변화를 적용하기 위해 많은 연산을 해야 한다. React는 이부분을 Virtual DOM을 사용해 성능을 개선하였다.
-
+  + DOM에 변화가 생기면 렌더 트리를 재생성하고 이 과정에서 모든 요소들의 스타일이 다시 계산되고, 레이아웃을 만들고 페인팅을 하는 과정이 반복된다. DOM 조작이 많이 발생한다면 브라우저가 변화를 적용하기 위해 많은 연산을 해야 한다. React는 이부분을 Virtual DOM을 사용해 성능을 개선하였다.  
+![](https://user-images.githubusercontent.com/6733004/44947258-73963380-ae45-11e8-96f2-8a183e2d2d48.png)  
 > + DOM Tree 생성
 >    + 브라우저의 렌더 엔진이 HTML 파싱후 DOM Tree 생성 
 >  + Render Tree 생성
@@ -60,13 +60,12 @@
 - Vritual DOM은 어떻게 동작하는가?
   + Vritual DOM은 새로운 개념이 아니다. DOM 트리의 변화를 감지하여 실제 변경이 일어난 부분에 대해 오프라인 DOM에 적용하고, 모든 연산이 끝나면 최종적인 변화를 실제 DOM에 한번에 적용하는 것이다.
 
-- Tree Diff 알고리즘
-  + http://nillk.tistory.com/27
-  + http://guswnsxodlf.github.io/react-diff-algorithm
-  + http://book.algospot.com/estimation.html
-
-- 재조정(Reconciliation)
-  + https://reactjs-kr.firebaseapp.com/docs/reconciliation.html
+> - Tree Diff 알고리즘
+>   + http://nillk.tistory.com/27
+>   + http://guswnsxodlf.github.io/react-diff-algorithm
+>   + http://book.algospot.com/estimation.html
+> - 재조정(Reconciliation)
+>   + https://reactjs-kr.firebaseapp.com/docs/reconciliation.html
 
 - 단방향 데이터 흐름은 왜 필요한가?
   + React.js는 단방향 데이터 흐름을 지향한다. 양방향 데이터 바인딩을 사용할 때처럼 작성할 코드의 양이 확연히 줄거나 하지는 않지만 애플리케이션의 데이터를 관리하는 모델 컴포넌트가 있고 그 데이터를 UI 컴포넌트에 전달하는 단순한 데이터 흐름으로 이해하고 관리하기 쉬운 애플리케이션을 만들 수 있다.
