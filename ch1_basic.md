@@ -36,7 +36,7 @@
     + 반응형 (Reactive) 프로그래밍
 
 - Virtual DOM
-  + jQuery의 문제점을 개선 
+  + jQuery의 DOM 조작 방식에 대한 성능 문제
   + DOM에 대한 새로운 접근방식 
 
 - Vritual DOM은 어떻게 동작하는가?
