@@ -2,3 +2,6 @@
 
 - [1장. React 살펴보기](ch1_basic)
 - [2장. React 첫걸음](ch2_baby_steps)
+
+- Appendix
+  + [React를 위한 ES6](appendix_a_brief_overview_of_es6_for_react)
