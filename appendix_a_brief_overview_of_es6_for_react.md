@@ -90,7 +90,7 @@ const location = (name, city) => console.log(`${name} is from ${city}.`);
 
 > [리액트에서 화살표 함수(arrow function)는 선택이 아닌 필수](https://blueshw.github.io/2017/07/01/arrow-function/)
 
-## 구조분해 (Destructuring) 또는 구조화 할당 (Destructuring Assignment)
+## 구조분해 (Destructuring) / 구조화 할당 (Destructuring Assignment)
 구조 분해를 사용해 객체 안에 있는 필드 값을 원하는 변수에 대입할 수 있다.  
 
 - 배열 구조 분해
