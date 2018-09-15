@@ -1,6 +1,6 @@
 ## React 컴포넌트 상태 객체
 React 컴포넌트는 상태 값을 이용해 UI를 표현한다.   
-컴포넌트 상태는 객체의 인스턴스 속성(Properties)을 이용해 관리하며, 컴포넌트간에 단방향으로 데이터를 주고받는 `props`와 컴포넌트 내부에서 사용하는 `this.state`가 있다. 
+컴포넌트 상태는 객체의 인스턴스 속성(Properties)을 이용해 관리하며, 컴포넌트간에 단방향으로 데이터를 주고받는 `props`와 컴포넌트 내부에서 사용하는 `state`가 있다. 
 
 ![reactjs-props-state](https://user-images.githubusercontent.com/6733004/45532511-48d9b100-b82f-11e8-8f3d-6611900edc02.png)  
 
