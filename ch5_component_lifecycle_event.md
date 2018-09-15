@@ -140,6 +140,10 @@ v17 부터는 `UNSAFE_` prefix를 붙여서 사용해야 한다.
 - `componentWillReceiveProps` 대체 메서드 추가 `getDerivedStateFromProps`
 - `componentWillUpdate` 대체 메서드 추가 `getSnapshotBeforeUpdate`
 
+  
+![0_oodfq7pzaqg6yeth_](https://user-images.githubusercontent.com/6733004/45587740-f8ed0e00-b944-11e8-9c99-7baab37944e8.jpg)
+  
+
 ### 변경된 이유
 - 초기 렌더링을 제어하는 방법이 많아져서 혼란이 됨.
 - 오류 처리 인터럽트 동작시에 메모리 누수 발생할 수 있음.
