@@ -2,8 +2,8 @@
 
 - [1장. React 살펴보기](ch1_basic)
 - [2장. React 첫걸음](ch2_baby_steps)
-- [3장. JSX]()
-- [4장. React 컴포넌트와 상태 객체(ch4_making_react_interaction_with_states)
+- 3장. JSX
+- [4장. React 컴포넌트와 상태 객체](ch4_making_react_interaction_with_states)
 
 - Appendix
   + [React를 위한 ES6](appendix_a_brief_overview_of_es6_for_react)
