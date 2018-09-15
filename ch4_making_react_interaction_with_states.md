@@ -109,7 +109,7 @@ const Button = props => (<button onClick={props.onClick}>{props.text}</button>)
 
 
 ## 컨테이너 컴포넌트와 프레젠테이션 컴포넌트 (Container x Presentational Components)
-이 패턴은 댄 아브라모프(Dan Abramov)가 Smart & Dumb 컴포넌트란 이름으로 제시하였습니다. 후에 더욱 정확한 의미 전달을 위해 명칭이 변경되었다. 두 컴포넌트는 로직의 분리의 관점에서 나눌수 있다.  
+이 패턴은 댄 아브라모프(Dan Abramov)가 Smart & Dumb 컴포넌트란 이름으로 사용하였다. 후에 더욱 정확한 의미 전달을 위해 명칭이 변경되었다. 컨테이너 컴포넌트와 프레젠테이션 컴포넌트는 로직 분리의 관점에서 구분하는 표현이다.  
 단순히 `props`, `state`로 화면을 그리는데 넘겨받는 것이 아니라 Ajax 요청이나 localStorage 등을 통해 데이터를 fetching 해야 할 경우  데이터까지 다루게 되므로 재사용성이 떨어진다. 이러한 상황에서 동작을 다루는 부분과 표현을 다루는 부분을 분리하여 작성하는 컴포넌트 패턴이다. **`state` 존재 여부가 두 컴포넌트를 구분하는 것은 아니다**
 
 ![](https://user-images.githubusercontent.com/6733004/45538483-2dc46c80-b842-11e8-8326-1134f900f742.png)
