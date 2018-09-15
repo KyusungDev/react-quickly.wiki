@@ -134,17 +134,15 @@ componentWillUnmount(){
 > [React 컴포넌트와 컴포넌트 라이프사이클](http://webframeworks.kr/tutorials/react/components-and-lifecycle/)  
 
 ## React v16.3 이후에 변경된 부분
-`componentWillMount`, `componentWillReceiveProps`, `componentWillUpdate`를 v17 부터 사용할 수 없다.  
-v17 부터는 `UNSAFE_` prefix를 붙여서 사용해야 한다.  
-
+- `componentWillMount`, `componentWillReceiveProps`, `componentWillUpdate`를 v17 부터 사용불가 
 - `componentWillReceiveProps` 대체 메서드 추가 `getDerivedStateFromProps`
 - `componentWillUpdate` 대체 메서드 추가 `getSnapshotBeforeUpdate`
-
+- `componentDidCatch` 컴포넌트 에러 핸들링 API 추가
   
 ![0_oodfq7pzaqg6yeth_](https://user-images.githubusercontent.com/6733004/45587740-f8ed0e00-b944-11e8-9c99-7baab37944e8.jpg)
   
 
-### 변경된 이유
+### 변경 이유
 - 초기 렌더링을 제어하는 방법이 많아져서 혼란이 됨.
 - 오류 처리 인터럽트 동작시에 메모리 누수 발생할 수 있음.
 - React 커뮤니티에서도 가장 혼란을 야기하는 라이프 사이클
@@ -174,7 +172,6 @@ static getDerivedStateFromProps(nextProps, prevState) {
 }
 ```
 
-
 ### getSnapshotBeforeUpdate
 `getSnapshotBeforeUpdate`은 `componentWillUpdate`의 대체 역할로 작성된 메서드로 DOM이 업데이트 직전에 호출된다. (이 라이프 사이클은 많이 필요하지 않지만, 렌더링되는 동안 수동으로 스크롤 위치를 유지해야할 때와 같은 경우에는 유용할 수 있다)
 
@@ -200,17 +197,50 @@ getSnapshotBeforeUpdate(prevProps, prevState) {
 }
 ```
 
+
+### componentDidCatch
+컴포넌트 오류 처리 개선을 위해 추가되었다.  
+에러 발생시에 `state`를 변경하고 `render`에서 해당 처리를 구현하면 된다.  
+주의할점은 자식 컴포넌트에서 발생하는 에러만 잡아낼 수 있고, 자신의 에러는 잡아낼수 없다.
+  
+```js
+class ErrorBoundary extends React.Component {
+  constructor(props) {
+    super(props);
+    this.state = { hasError: false };
+  }
+
+  componentDidCatch(error, info) {
+    // Display fallback UI
+    this.setState({ hasError: true });
+    // You can also log the error to an error reporting service
+    logErrorToMyService(error, info);
+  }
+
+  render() {
+    if (this.state.hasError) {
+      // You can render any custom fallback UI
+      return <h1>Something went wrong.</h1>;
+    }
+    return this.props.children;
+  }
+}
+```
+
+> [에러 처리 예제](https://codesandbox.io/s/9q108qk07p)
+
 ### 버전별 계획
-- 16.3: 안전하지 않은 라이프 사이클에 대한 별칭 소개, UNSAFE_componentWillMount, UNSAFE_componentWillReceiveProps, UNSAFE_componentWillUpdate. (이 릴리즈에서는 이전 라이프 사이클 이름과 새로운 별칭이 모두 동작한다.)
+- 16.3: 안전하지 않은 라이프 사이클에 대한 별칭 소개, UNSAFE_componentWillMount, UNSAFE_componentWillReceiveProps, UNSAFE_componentWillUpdate. (이 릴리즈에서는 이전 라이프 사이클 이름과 새로운 별칭이 모두 동작한다)
   
-- 향후 16.x release: componentWillMount,componentWillReceiveProps,componentWillUpdate에 대한 제거 예정 경고가 활성화된다. (이 릴리즈에서는 이전 라이프 사이클 이름과 새 별칭이 모두 작동하지만 이전 이름은 DEV 모드 경고를 기록한다.)
+- 향후 16.x release: componentWillMount,componentWillReceiveProps,componentWillUpdate에 대한 제거 예정 경고가 활성화된다. (이 릴리즈에서는 이전 라이프 사이클 이름과 새 별칭이 모두 작동하지만 이전 이름은 DEV 모드 경고를 기록한다)
   
-- ** 17.0 ** :componentWillMount,componentWillReceiveProps 및componentWillUpdate가 제거됨. (오직 "UNSAFE_"으로 시작하는 새로운 라이프 사이클만이 동작 할 것이다.)
+- ** 17.0 ** :componentWillMount,componentWillReceiveProps 및componentWillUpdate가 제거됨. (오직 "UNSAFE_"으로 시작하는 새로운 라이프 사이클만이 동작 할 것이다)
 
 
 > [reading-dom-properties-before-an-update](https://reactjs.org/blog/2018/03/27/update-on-async-rendering.html#reading-dom-properties-before-an-update)
 
 ## 참고
+- [LifeCycle API](https://velopert.com/3631)
 - [React Deprecated Component Lifecyle](https://qvil.github.io/react/deprecated-component-life-cycle/) 
 - 원열님이 작성해준 예제
 
