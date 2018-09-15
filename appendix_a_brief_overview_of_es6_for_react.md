@@ -81,7 +81,22 @@ const location = (name, city) => console.log(`${name} is from ${city}.`);
 - 한줄 코드인경우 `return` 구문없이 자동으로 반환된다
 
 ### 화살표 함수와 this
-[예제](https://codesandbox.io/s/q5j7m1rp6)  
+```js
+class App extends React.Component {
+  handleClick() {
+    console.log(this);
+  }
+  render() {
+    return (
+      <button type="button" onClick={this.handleClick.bind(this)}>
+        Goodbye bind
+      </button>
+    );
+  }
+}
+```
+
+> [예제](https://codesandbox.io/s/q5j7m1rp6)  
 
 - bind()함수는 전달된 인자를 this로 보내는 바인딩 함수를 만든다.
 - this는 다른 언어와 달리 실행 문맥(context)에 따라 변한다.
