@@ -172,7 +172,7 @@ class Example extends PureComponent {
   }
 ```
 
-> [ReactShallowRenderer.js](https://github.com/facebook/react/blob/144328fe81719e916b946e22660479e31561bb0b/packages/react-test-renderer/src/ReactShallowRenderer.js)
+> [ReactShallowRenderer.js](https://github.com/facebook/react/blob/144328fe81719e916b946e22660479e31561bb0b/packages/react-test-renderer/src/ReactShallowRenderer.js)  
 > [shallowEqual.js](https://github.com/facebook/fbjs/blob/c69904a511b900266935168223063dd8772dfc40/packages/fbjs/src/core/shallowEqual.js)
 
 ## 참고
