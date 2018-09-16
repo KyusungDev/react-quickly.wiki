@@ -120,20 +120,6 @@ const Button = props => (<button onClick={props.onClick}>{props.text}</button>)
 - 데이터 Fetching 등을 위한 state가 존재할 수 있다.
 
 ```js
-const UserList = props => 
-(<ul>
-  {props.users.map(u => (
-    <li>{u.name} - {u.age} years old</li>
-  ))}
-</ul>)
-```
-
-### 프레젠테이션 컴포넌트
-- JSX를 이용한 마크업이 존재한다.
-- render에 필요한 데이터는 이미 존재한다고 가정한다.
-- UI를 위한 state가 존재할 수 있다.
-
-```js
 class UserListContainer extends React.Component {
   constructor() {
     super();
@@ -148,6 +134,20 @@ class UserListContainer extends React.Component {
     return <UserList users={this.state.users} />
   } 
 }
+```
+
+### 프레젠테이션 컴포넌트
+- JSX를 이용한 마크업이 존재한다.
+- render에 필요한 데이터는 이미 존재한다고 가정한다.
+- UI를 위한 state가 존재할 수 있다.
+
+```js
+const UserList = props => 
+(<ul>
+  {props.users.map(u => (
+    <li>{u.name} - {u.age} years old</li>
+  ))}
+</ul>)
 ```
 
 ## Pure Component
