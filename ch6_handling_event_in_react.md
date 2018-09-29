@@ -5,7 +5,7 @@
 onClick={ function() { console.log(this) }} // undefiend
 onClick={ () => console.log(this) } // App { ... }
 ```
-  + [예제](https://codesandbox.io/s/86zp9v42)
+> [예제 코드](https://codesandbox.io/s/86zp9v42)
 
 
 - this가 가지는 값
@@ -91,7 +91,7 @@ class LoggingButton extends React.Component {
 }
 
 ```
-> [Handling Events](https://reactjs.org/docs/handling-events.html)
+> [Handling Events](https://reactjs.org/docs/handling-events.html)  
 > [The best way to bind event handlers in React](https://medium.freecodecamp.org/the-best-way-to-bind-event-handlers-in-react-282db2cf1530)
 
 
@@ -107,9 +107,7 @@ class LoggingButton extends React.Component {
 ```js
 const ClickCounterButton = props => {
   return (
-    <button onClick={props.handler}>
-      Don't touch me with your dirty hands!
-    </button>
+    <button onClick={props.handler}>Don't touch me with your dirty hands!</button>
   );
 };
 
