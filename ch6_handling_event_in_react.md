@@ -107,7 +107,7 @@ class LoggingButton extends React.Component {
 ```js
 const ClickCounterButton = props => {
   return (
-    <button onClick={props.handler}>Don't touch me with your dirty hands!</button>
+    <button onClick={props.handler}>Don`t touch me with your dirty hands!</button>
   );
 };
 
