@@ -8,4 +8,4 @@
 - [6장. React에서 이벤트 다루기](ch6_handling_event_in_react)
 - Appendix
   + [React를 위한 ES6](appendix_a_brief_overview_of_es6_for_react)
-  + [함수형 프로그래밍이란](appendix_functional_programming)
+  + [함수형 프로그래밍](appendix_functional_programming)
