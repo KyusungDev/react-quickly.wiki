@@ -26,7 +26,7 @@ headr와 paragraph를 웹사이트에 보여주고 싶다는 것만 명령하면
 </article>
 ```
 
-- 명령형 코드와 선언형 코드 비교
+### 명령형 코드와 선언형 코드 비교
 ```js
 // 명령형
 function double (arr) {
