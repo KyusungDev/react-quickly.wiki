@@ -16,7 +16,34 @@ Button.propTypes = {
 
 ```
 > [예제 코드](https://codesandbox.io/s/42zn2q4ywx)  
-> [typechecking-with-proptypes](ttps://reactjs.org/docs/typechecking-with-proptypes.html)
+> [typechecking-with-proptypes](https://reactjs.org/docs/typechecking-with-proptypes.html)  
+## 커링
+- 커링은 1967년 Christopher Strachey 가 Haskell Brooks Curry의 이름에서 사용 됨.
+- 커링이란 **다중인자를 받는 함수를 단일 인자 함수열**로 만드는 것을 말함.
+
+```js
+/* Function expression */
+function calc(f) {
+  return function(a) {
+    return function(b) {
+      return f(a, b);
+    };
+  };
+}
+
+/* Arrow function expression */
+const calc = f => a => b => f(a, b);
+
+const sum = calc((a, b) => a + b);
+console.log(sum(10)(5)); // 15
+
+const sub = calc((a, b) => a > b ? a - b : b - a);
+console.log(sub(15)(5)); // 10
+
+const sum10 = sum(10); // (10, b) => b + 10
+const sub15 = sub(15); // (a, 5) => 5 - a
+console.log(sum10(sub15(10))); // 15
+```
 
 ## 커링을 이용한 HOF 만들기
 ```js
@@ -62,7 +89,7 @@ console.log(map(n => n * n)(filter(n => n % 2)([1, 2, 3, 4, 5])));
 
 ## HOC(High-Order Component)
 ### Higher Order Components는 무엇일까?
-- Higher Order Component는 다른 컴포넌트를 감싸는 리액트 컴포넌트 일뿐이다.
+- Higher Order Component는 다른 컴포넌트를 감싸는 리액트 컴포넌트
 
 ### HOC로 무엇을 할 수 있을까?
 높은 수준의 HOC를 사용하면 다음과 같은 것을 할 수 있다.  
