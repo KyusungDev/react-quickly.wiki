@@ -15,9 +15,10 @@ class App extends React.Component {
   };
 
   render() {
+    const { title } = this.state;
     return (
       <div className="App">
-        <input type="text" name="title" onChange={this.handleChange} />
+        <input type="text" name="title" value={title} onChange={this.handleChange} />
       </div>
     );
   }
