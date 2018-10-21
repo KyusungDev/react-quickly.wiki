@@ -102,7 +102,7 @@ console.log(map(n => n * n)(filter(n => n % 2)([1, 2, 3, 4, 5])));
 ## 기본 HOC의 구조
 ```js
 function withSubscription(WrappedComponent) {
-  /* 반환할 Component 구현 */
+  /* 새로운 Component 구현 */
   class WithSubscription extends React.Component { ... }
 
   /* Component 이름 정의*/
