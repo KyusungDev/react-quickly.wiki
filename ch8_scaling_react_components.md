@@ -136,8 +136,8 @@ const withColor = color => WrappedComponent => {
       return <div style={{color: color}}><WrappedComponent {...this.props} /></div>;
     }
   }
-  WithColor.displayName = `WithColor(${WrappedComponent.displayName})`;
 
+  WithColor.displayName = `WithColor(${WrappedComponent.displayName})`;
   return WithColor;
 }
 
